@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Secret Letter For Tripti ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;min-height:100vh;
+display:flex;align-items:center;justify-content:center;
+padding:20px;
+background:radial-gradient(circle,#641039,#170015,#050008);
+font-family:Georgia,serif;text-align:center;color:white;
+}
+.wrap{width:100%;max-width:420px}
+h1{color:pink;text-shadow:0 0 15px pink}
+.card{
+background:#281024;padding:25px 18px;
+border:1px solid pink;border-radius:20px;
+box-shadow:0 0 30px #ff4b9d55;
+}
+.heart{font-size:55px;animation:pulse 1.5s infinite}
+input{
+width:100%;padding:15px;border:0;
+border-radius:10px;text-align:center;font-size:20px;
+}
+button{
+background:#ffb5d2;color:#42132e;
+border:0;border-radius:10px;padding:14px 25px;
+font-size:17px;margin-top:15px;font-weight:bold;
+}
+#letter{
+display:none;background:#fff0e8;color:#672344;
+padding:23px 18px;border-radius:16px;
+margin-top:20px;line-height:1.8;
+animation:show 1.2s;
+}
+#letter h2{color:#b52d68}
+#error{color:pink}
+@keyframes pulse{50%{transform:scale(1.2)}}
+@keyframes show{
+from{opacity:0;transform:scale(.5)}
+to{opacity:1;transform:scale(1)}
+}
+.petal{
+position:fixed;top:-20px;pointer-events:none;
+animation:fall linear forwards;
+}
+@keyframes fall{
+to{transform:translateY(110vh) rotate(500deg);opacity:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>💌 SECRET LETTER 💌</h1>
+
+<div class="card" id="gate">
+<div class="heart">❤️</div>
+<h2>Special Gift For You</h2>
+<p>Enter Your Secret Password</p>
+<input id="pass" type="password" placeholder="Password">
+<button onclick="openLetter()">OPEN MY LETTER ❤️</button>
+<p id="error"></p>
+</div>
+
+<div id="letter">
+<div style="font-size:35px">🌹💗🌹</div>
+<h2>My Dear Best Friend Tripti 💗</h2>
+
+<p><b>Happy New Year in advance, my bestie! 🥳❤️</b></p>
+
+<p>
+Tui amar life-er emon ekjon manus,
+jar sathe kotha bolle mon valo hoye jay.
+Tor moto ekta best friend amar life-e ache,
+eta amar jonno onek boro gift. 🥹
+</p>
+
+<p>
+Notun bochore tor jonno amar onek onek
+doa ar wish roilo. Tui sobsomoy happy thakbi,
+hasbi, ar tor sob shopno puron hok. ❤️
+</p>
+
+<p>Toke amar ekta chotto abdar ache. 🥺</p>
+
+<p>
+Kal New Year-er 1st SMS-ta jeno tor kach
+thekei pai. Jani eta chotto ekta abdar,
+kintu amar kache onek special.
+Tor ar Tasmia-r message diye notun
+bochorta shuru korte chai. 🥰
+</p>
+
+<p>
+Thank you amar life-e thakar jonno.
+Never change, always stay my favourite bestie.
+</p>
+
+<h2>Love You Bby! ❤️😘</h2>
+<h2>Happy New Year 2027! 🎉💗</h2>
+🌹💌🌹
+</div>
+</div>
+
+<script>
+function openLetter(){
+if(document.getElementById("pass").value==="05436"){
+document.getElementById("gate").style.display="none";
+document.getElementById("letter").style.display="block";
+setInterval(()=>{
+let p=document.createElement("div");
+p.className="petal";
+p.textContent="🌹";
+p.style.left=Math.random()*100+"vw";
+p.style.animationDuration=(4+Math.random()*4)+"s";
+document.body.appendChild(p);
+setTimeout(()=>p.remove(),8000);
+},500);
+}else{
+document.getElementById("error").textContent="Wrong Password! ❤️";
+}
+}
+</script>
+</body>
+</html>
